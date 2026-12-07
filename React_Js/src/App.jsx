@@ -30,10 +30,10 @@
 // import StudentForm from "./30-11-2026/components/StudentForm";
 // import StudentList from "./30-11-2026/components/StudentList";
 // import UserList from "./02-12-2026/UserList";
+// import ReduxCart from "./03-12-2026/components/ReduxCart";
 
 // </div>
 
-import ReduxCart from "./03-12-2026/components/ReduxCart";
 function App() {
    
     return (
@@ -59,7 +59,7 @@ function App() {
       {/* <DynamicForm /> */}
       {/* <CounterOne /> */}
       {/* <CounterTwo /> */}
-    <ReduxCart />
+      {/* <ReduxCart /> */}
     
     
 
