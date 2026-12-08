@@ -31,27 +31,19 @@
 // import StudentList from "./30-11-2026/components/StudentList";
 // import UserList from "./02-12-2026/UserList";
 // import ReduxCart from "./03-12-2026/components/ReduxCart";
-
-import About from "./07-12-2026/pages/About";
-import Dashboard from "./07-12-2026/pages/Dashboard";
-import Home from "./07-12-2026/pages/Home";
-import Login from "./07-12-2026/pages/Login";
-import StudentDetails from "./07-12-2026/pages/StudentDetails";
-import StudentList from "./07-12-2026/pages/StudentList";
+// import About from "./07-12-2026/pages/About";
+// import Dashboard from "./07-12-2026/pages/Dashboard";
+// import Home from "./07-12-2026/pages/Home";
+// import Login from "./07-12-2026/pages/Login";
+// import StudentDetails from "./07-12-2026/pages/StudentDetails";
+// import StudentList from "./07-12-2026/pages/StudentList";
+import StudentForm from "./08-12-2026/components/StudentForm";
 
 // </div>
 
 function App() {
 
-   const [isLoggedIn, setIsLoggedIn] = useState(false);
-
-    function handleLogin() {
-        setIsLoggedIn(true);
-    }
-
-    function handleLogout() {
-        setIsLoggedIn(false);
-    }
+   
   
     return (
     <div>
@@ -78,50 +70,7 @@ function App() {
       {/* <CounterTwo /> */}
       {/* <ReduxCart /> */}
       
-
-      <Navbar
-                isLoggedIn={isLoggedIn}
-                onLogout={handleLogout}
-            />
-
-            <Routes>
-
-                <Route path="/" element={<Home />} />
-
-                <Route path="/about" element={<About />} />
-
-                <Route
-                    path="/students"
-                    element={<StudentList />}
-                />
-
-                <Route
-                    path="/students/:id"
-                    element={<StudentDetails />}
-                />
-
-                <Route
-                    path="/login"
-                    element={
-                        <Login onLogin={handleLogin} />
-                    }
-                />
-
-                <Route
-                    path="/dashboard"
-                    element={
-                        <ProtectedRoute isLoggedIn={isLoggedIn}>
-                            <Dashboard />
-                        </ProtectedRoute>
-                    }
-                />
-
-                <Route
-                    path="*"
-                    element={<h2>404 - Page Not Found</h2>}
-                />
-
-            </Routes>
+      <StudentForm />
     
 
     </div>
