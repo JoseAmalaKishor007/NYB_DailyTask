@@ -37,14 +37,12 @@
 // import Login from "./07-12-2026/pages/Login";
 // import StudentDetails from "./07-12-2026/pages/StudentDetails";
 // import StudentList from "./07-12-2026/pages/StudentList";
-import StudentForm from "./08-12-2026/components/StudentForm";
+// import StudentForm from "./08-12-2026/components/StudentForm";
 
 // </div>
 
 function App() {
-
-   
-  
+ 
     return (
     <div>
       {/* <JSXTopics />
@@ -69,8 +67,8 @@ function App() {
       {/* <CounterOne /> */}
       {/* <CounterTwo /> */}
       {/* <ReduxCart /> */}
+      {/* <StudentForm /> */}
       
-      <StudentForm />
     
 
     </div>
