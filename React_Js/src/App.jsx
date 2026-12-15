@@ -38,6 +38,9 @@
 // import StudentDetails from "./07-12-2026/pages/StudentDetails";
 // import StudentList from "./07-12-2026/pages/StudentList";
 // import StudentForm from "./08-12-2026/components/StudentForm";
+import Navbar from "./11-12-2026/components/Navbar";
+import ProductList from "./11-12-2026/components/ProductList";
+import Cart from "./11-12-2026/components/Cart";
 
 // </div>
 
@@ -69,7 +72,11 @@ function App() {
       {/* <ReduxCart /> */}
       {/* <StudentForm /> */}
       
-    
+       <Navbar />
+
+      <ProductList />
+
+      <Cart />
 
     </div>
   );
